@@ -1,0 +1,13 @@
+{
+    "name": "avinash-kumar-portfolio",
+    "version": "1.0.0",
+    "description": "Enterprise Portfolio - Avinash Kumar | Full Stack Developer",
+    "scripts": {
+        "client": "cd client && npm run dev",
+        "server": "cd server && npm run dev",
+        "dev": "cd client && npm run dev",
+        "install-all": "cd client && npm install && cd ../server && npm install"
+    },
+    "author": "Avinash Kumar",
+    "license": "MIT"
+}
